@@ -172,4 +172,4 @@ O **Tá na Hora** é um app de apoio aos idosos, com lembretes de remédios, rec
 
 <p align="center">
   <img src="starry-night.jpg" width="100%" alt="Pintura de noite estrelada em tons de roxo" />
-</p>git add .
+</p>
